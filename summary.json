@@ -1,0 +1,15 @@
+[
+  {
+    "TotalAccounts": 100,
+    "TotalDepositAmount": 114503599.9,
+    "TotalWithdrawAmount": 87394448.9,
+    "TotalBalance": 27109151,
+    "TotalInterestExpense": 111629.03,
+    "TotalSilverMembers": 75,
+    "TotalGoldMembers": 10,
+    "TotalPlatinumMembers": 0,
+    "TotalNormalActivity": 7737,
+    "TotalSuspiciousActivity": 325,
+    "AvgYearBalanceGrowth": 106.24
+  }
+]
